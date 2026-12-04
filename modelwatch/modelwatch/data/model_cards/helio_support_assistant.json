@@ -1,0 +1,15 @@
+{
+  "name": "Helio Support Assistant",
+  "version": "2.1.0",
+  "developer": "Helio Systems (fictional)",
+  "model_type": "Narrow conversational AI",
+  "purpose": "Answer public product FAQs and route unresolved queries to support agents.",
+  "intended_users": "Customers and support agents",
+  "deployment_context": "Public website; no sensitive personal data intended; human escalation available",
+  "capabilities": "FAQ retrieval, response drafting, ticket routing",
+  "limitations": "Can provide inaccurate answers; knowledge base coverage is incomplete",
+  "training_data": "Vendor documentation describes licensed and public text; details partially disclosed",
+  "evaluation_results": "FAQ accuracy and escalation tests completed; red-team summary available",
+  "known_risks": "Hallucination, misleading output, prompt injection",
+  "verification_status": "Developer-/owner-supplied; not independently verified"
+}

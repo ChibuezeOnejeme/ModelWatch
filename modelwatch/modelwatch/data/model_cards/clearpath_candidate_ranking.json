@@ -1,0 +1,15 @@
+{
+  "name": "ClearPath Candidate Ranking",
+  "version": "1.0.0",
+  "developer": "Northstar Analytics (fictional)",
+  "model_type": "Predictive ML",
+  "purpose": "Rank and shortlist job candidates for recruiter review using application information.",
+  "intended_users": "Recruiters and talent acquisition teams",
+  "deployment_context": "EU hiring workflow; human recruiter makes final decision; personal data and candidate scoring",
+  "capabilities": "Candidate ranking, skill matching, summarisation",
+  "limitations": "May reflect historical hiring bias; performance varies by role and language",
+  "training_data": "Provider states historical CV and job outcome data; provenance not independently verified",
+  "evaluation_results": "Offline ranking test disclosed; subgroup performance evidence pending",
+  "known_risks": "Discrimination, privacy, automation bias",
+  "verification_status": "Developer-/owner-supplied; not independently verified"
+}

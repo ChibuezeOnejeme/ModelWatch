@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    ports: ["8501:8501"]
+    environment:
+      OPA_URL: http://opa:8181/v1/data/modelwatch/decision
+      MODELWATCH_POLICY_MODE: opa
+      MODELWATCH_DB: /app/data/modelwatch.db
+    volumes:
+      - modelwatch_data:/app/data
+    depends_on: [opa]
+  opa:
+    image: openpolicyagent/opa:1.0.0
+    command: ["run", "--server", "--addr=0.0.0.0:8181", "/policies"]
+    ports: ["8181:8181"]
+    volumes:
+      - ./modelwatch/policies:/policies:ro
+volumes:
+  modelwatch_data:

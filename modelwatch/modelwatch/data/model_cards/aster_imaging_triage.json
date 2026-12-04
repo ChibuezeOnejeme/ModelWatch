@@ -1,0 +1,15 @@
+{
+  "name": "Aster Imaging Triage",
+  "version": "0.9.0",
+  "developer": "Aster MedTech (fictional)",
+  "model_type": "Computer vision",
+  "purpose": "Prioritise medical images for clinician review; does not diagnose or replace clinicians.",
+  "intended_users": "Radiology clinicians",
+  "deployment_context": "Hospital workflow; clinician review required; health data processed",
+  "capabilities": "Image prioritisation and anomaly flagging",
+  "limitations": "Not validated for all scanners or populations; not for autonomous diagnosis",
+  "training_data": "Provider summary of de-identified imaging cohorts; independent provenance audit outstanding",
+  "evaluation_results": "Retrospective validation reported; prospective site validation incomplete",
+  "known_risks": "Missed findings, dataset shift, privacy, overreliance",
+  "verification_status": "Developer-/owner-supplied; not independently verified"
+}
